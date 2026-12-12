@@ -1,0 +1,3 @@
+User Registration Module
+Registration using email and password
+Email validation enabled
